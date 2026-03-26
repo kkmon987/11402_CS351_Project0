@@ -22,7 +22,7 @@ int main()
          {
               if(nums[i]+nums[j]==target)
               {
-                cout<<i<<" "+j<<endl;
+                cout<<i<<" "<<j<<endl;
                 return 0;
               }
          }
